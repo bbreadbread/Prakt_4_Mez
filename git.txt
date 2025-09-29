@@ -1,2 +1,2 @@
 init, add, commit, branch, switch, status, config, merge, checkout
-Проблема опятьт во мне
+Проблема все таки во мне
